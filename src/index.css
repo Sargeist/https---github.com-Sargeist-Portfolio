@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  background: #0b0f14;
+  color: #e8f0ff;
+  font-family: 'Inter', sans-serif;
+}
+canvas {
+  display: block;
+}
